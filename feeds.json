@@ -1,193 +1,193 @@
 {
   "cves": [
     {
-      "id": "CVE-2026-129448",
-      "vendor": "Apache",
-      "product": "Roller",
-      "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-      "desc": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor…",
-      "added": "2026-11-20",
+      "id": "CVE-2026-120705",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer XML Injection Vulnerability",
+      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP…",
+      "added": "2026-11-27",
       "ransom": false
     },
     {
-      "id": "CVE-2026-123890",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter",
-      "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "desc": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to…",
-      "added": "2026-11-20",
+      "id": "CVE-2026-129243",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a…",
+      "added": "2026-11-27",
       "ransom": false
     },
     {
-      "id": "CVE-2025-42884",
-      "vendor": "SAP",
-      "product": "NetWeaver",
-      "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-      "desc": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected…",
-      "added": "2026-11-20",
+      "id": "CVE-2026-136716",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of…",
+      "added": "2026-11-27",
       "ransom": false
     },
     {
-      "id": "CVE-2026-76466",
-      "vendor": "Cisco",
-      "product": "Expressway Series",
-      "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-      "desc": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered…",
-      "added": "2026-11-20",
+      "id": "CVE-2026-103406",
+      "vendor": "Hewlett Packard Enterprise (HPE)",
+      "product": "Juniper Session Smart Conductor and Session Smart Router",
+      "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+      "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a…",
+      "added": "2026-11-25",
       "ransom": false
     },
     {
-      "id": "CVE-2024-10441",
-      "vendor": "Synology",
-      "product": "DiskStation Manager (DSM)",
-      "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-      "desc": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified…",
-      "added": "2026-11-18",
-      "ransom": true
-    },
-    {
-      "id": "CVE-2026-40217",
-      "vendor": "BerriAI",
-      "product": "LiteLLM",
-      "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-      "desc": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
-      "added": "2026-11-18",
+      "id": "CVE-2026-133469",
+      "vendor": "Vates",
+      "product": "Xen Orchestra",
+      "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+      "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via…",
+      "added": "2026-11-25",
       "ransom": false
     },
     {
-      "id": "CVE-2026-90817",
-      "vendor": "Vanderbilt University",
-      "product": "Research Electronic Data Capture (REDCap)",
-      "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-      "desc": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit…",
-      "added": "2026-11-18",
+      "id": "CVE-2025-41450",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800A Series",
+      "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+      "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store…",
+      "added": "2026-11-25",
       "ransom": false
     },
     {
-      "id": "CVE-2026-90436",
-      "vendor": "Apache",
-      "product": "Axis",
-      "name": "Apache Axis Unsafe Reflection Vulnerability",
-      "desc": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an…",
-      "added": "2026-11-18",
+      "id": "CVE-2023-25914",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800A Series",
+      "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+      "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+      "added": "2026-11-25",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2023-25915",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800A Series",
+      "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+      "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+      "added": "2026-11-25",
       "ransom": false
     }
   ],
   "ai": [
     {
-      "id": "2611.22115",
-      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-      "upvotes": 166,
-      "summary": "We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and…",
-      "date": "2026-11-18"
+      "id": "2611.29897",
+      "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+      "upvotes": 232,
+      "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive…",
+      "date": "2026-11-24"
     },
     {
-      "id": "2611.18397",
-      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
-      "upvotes": 156,
-      "summary": "We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training…",
-      "date": "2026-11-16"
+      "id": "2611.34051",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "upvotes": 146,
+      "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing,…",
+      "date": "2026-11-27"
     },
     {
-      "id": "2611.24738",
-      "title": "Jeveration: System One Models Now Generate",
-      "upvotes": 150,
-      "summary": "System One models such as Jev return decisions through fast, parallel prediction. In this paper, we introduce Jeveration, showing that the same decision paradigm can also generate high-quality images in a single forward pass.…",
-      "date": "2026-11-19"
+      "id": "2611.34232",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "upvotes": 123,
+      "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a…",
+      "date": "2026-11-27"
     },
     {
-      "id": "2611.18359",
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "upvotes": 141,
-      "summary": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks. Instead…",
-      "date": "2026-11-16"
+      "id": "2611.31201",
+      "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+      "upvotes": 108,
+      "summary": "Frontier multimodal models exhibit extraordinary generalization in generating robot actions from observations and instructions, enabling a new paradigm in which they serve directly as policies within closed-loop robotic…",
+      "date": "2026-11-24"
     },
     {
-      "id": "2611.21218",
-      "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
-      "upvotes": 104,
-      "summary": "Advancing medical AI for inclusive healthcare requires evaluation across diverse healthcare roles, tasks, and care settings, but benchmark coverage remains uneven. We introduce InclusionMed, an open medical AI evaluation…",
-      "date": "2026-11-17"
+      "id": "2611.35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "upvotes": 105,
+      "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard…",
+      "date": "2026-11-30"
     },
     {
-      "id": "2611.21072",
-      "title": "Sage S2.1 Flash Technical Report",
-      "upvotes": 102,
-      "summary": "We introduce Sage S2.1 Flash, a 320-billion-parameter general-purpose mixture-of-experts model designed to reason over scientific evidence and act in interactive environments. Sage Sci-Perception uses dedicated encoders for…",
-      "date": "2026-11-17"
+      "id": "2611.30634",
+      "title": "Rewirable Circuits in Transformers with Loom Attention",
+      "upvotes": 99,
+      "summary": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its…",
+      "date": "2026-11-25"
     }
   ],
   "cyber": [
     {
-      "id": "2611.26936",
-      "title": "SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models",
-      "authors": "Minda Zhao, Yue Zhang, Mengyu Wang",
-      "published": "2026-11-20",
-      "summary": "Vision-language models (VLMs) can infer private information from shared images, including locations, personally identifiable information (PII), and personal attributes such as age and sex, even from medical images. Adversarial…"
+      "id": "2611.37035",
+      "title": "ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment",
+      "authors": "Tiantian Sun, Yuyang Xie, Jinlong He et al.",
+      "published": "2026-11-27",
+      "summary": "Large language models (LLMs) and agents are increasingly adopted for vulnerability detection, yet precisely evaluating their effectiveness on real-world vulnerabilities remains challenging. Existing benchmarks suffer from two…"
     },
     {
-      "id": "2611.25470",
-      "title": "ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents",
-      "authors": "Zihao Dan, Jinyu Zhang, Jinzhao Lian et al.",
-      "published": "2026-11-19",
-      "summary": "Large language models (LLMs) are increasingly deployed as agents that translate user requests into sequences of local tool invocations. While prior cache-based side-channel attacks target the locally deployed models, they…"
+      "id": "2611.36530",
+      "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+      "authors": "Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng Yao et al.",
+      "published": "2026-11-26",
+      "summary": "Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents…"
     },
     {
-      "id": "2611.24362",
-      "title": "PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents",
-      "authors": "Lipeng He, Yihan Wang, Jiawen Zhang et al.",
-      "published": "2026-11-18",
-      "summary": "Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks. To uncover these…"
+      "id": "2611.33470",
+      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+      "authors": "Jeremy Canale",
+      "published": "2026-11-24",
+      "summary": "We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents…"
     },
     {
-      "id": "2611.27920",
-      "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models",
-      "authors": "Xuyang Liu, Zhiwei Xu, Zirui Li et al.",
-      "published": "2026-11-20",
-      "summary": "Neural network weights are usually treated as opaque artifacts of gradient descent. Recent work on weight space programming, however, suggests that large language models can inspect and rewrite another network's parameters…"
+      "id": "2611.33030",
+      "title": "SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment",
+      "authors": "Shivank Rajput, Himanshu Singh, A. V. Subramanyam",
+      "published": "2026-11-24",
+      "summary": "Large language models (LLMs) remain vulnerable to jailbreak attacks, where adversaries append optimized suffixes to otherwise benign looking prompts to bypass safety alignment. Existing optimization-based GCG-style attacks can…"
     },
     {
-      "id": "2611.25339",
-      "title": "From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware",
-      "authors": "Jungmin Park, Eunha Kim, Wooseop Kim et al.",
-      "published": "2026-11-19",
-      "summary": "As LLM agents increasingly generate RTL alongside the tests and reviews that validate it, self-generated evidence is a weak foundation for trustworthy hardware. We present our seven-stage verification-gated workflow, evolved…"
+      "id": "2611.31791",
+      "title": "SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?",
+      "authors": "Asma Farajidizaji, Vyas Raina, Vatsal Raina et al.",
+      "published": "2026-11-24",
+      "summary": "LLM agents increasingly collaborate in group chats while holding tool access to confidential records, which makes the shared chat an attack surface. It remains unclear whether several colluding attackers extract such information…"
     },
     {
-      "id": "2611.24313",
-      "title": "AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents",
-      "authors": "Stavros Damianakis, Konstantinos Psounis",
-      "published": "2026-11-18",
-      "summary": "Prompt injection is the dominant unsolved security risk for LLM agents, and the community now agrees that robustness must be measured against adaptive attackers rather than fixed benchmark injections. Many adaptive red teamers…"
+      "id": "2611.37071",
+      "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+      "authors": "Jiahe Chen, Mengdi Li, Junjie Huang et al.",
+      "published": "2026-11-27",
+      "summary": "Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs.…"
     }
   ],
   "classics": [
     {
-      "id": "1801.01203",
-      "title": "Spectre Attacks: Exploiting Speculative Execution",
-      "authors": "Paul Kocher, Daniel Genkin, Daniel Gruss et al.",
+      "id": "1801.01207",
+      "title": "Meltdown",
+      "authors": "Moritz Lipp, Michael Schwarz, Daniel Gruss et al.",
       "published": "2018-01-03",
-      "summary": "Modern processors use branch prediction and speculative execution to maximize performance. For example, if the destination of a branch depends on a memory value that is in the process of being read, CPUs will try guess the…",
+      "summary": "The security of computer systems fundamentally relies on memory isolation, e.g., kernel address ranges are marked as non-accessible and are protected from user access. In this paper, we present Meltdown. Meltdown exploits side…",
       "domain": "cyber",
       "year": "2018",
       "why": {
-        "en": "Speculative execution turned into a practical way to read memory across security boundaries.",
-        "es": "La ejecución especulativa convertida en una forma práctica de leer memoria saltándose los límites de seguridad."
+        "en": "The companion attack that let user programs read kernel memory.",
+        "es": "El ataque gemelo que permitía a programas de usuario leer memoria del kernel."
       }
     },
     {
-      "id": "1706.03762",
-      "title": "Attention Is All You Need",
-      "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar et al.",
-      "published": "2017-06-12",
-      "summary": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention…",
+      "id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": "Patrick Lewis, Ethan Perez, Aleksandra Piktus et al.",
+      "published": "2020-05-22",
+      "summary": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely…",
       "domain": "ai",
-      "year": "2017",
+      "year": "2020",
       "why": {
-        "en": "The Transformer: the architecture behind today's language models.",
-        "es": "El Transformer: la arquitectura detrás de los modelos de lenguaje actuales."
+        "en": "The original RAG paper, directly behind my thesis work.",
+        "es": "El artículo original de RAG, directamente relacionado con mi TFG."
       }
     }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }
