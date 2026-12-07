@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "curated": [
     {
       "id": "vulnerable-week-2026",
@@ -181,85 +181,85 @@
   ],
   "auto": [
     {
-      "name": "erkamyaman/rea-games",
-      "url": "https://github.com/erkamyaman/rea-games",
-      "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-      "stars": 588,
+      "name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "stars": 864,
+      "lang": "PowerShell",
+      "topic": "Reverse engineering",
+      "created": "2026-12-06"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 290,
+      "lang": "Rust",
+      "topic": "Reverse engineering",
+      "created": "2026-12-07"
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": 271,
+      "lang": "",
+      "topic": "Local LLM",
+      "created": "2026-12-07"
+    },
+    {
+      "name": "maam00/fujikit",
+      "url": "https://github.com/maam00/fujikit",
+      "desc": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
+      "stars": 240,
+      "lang": "Swift",
+      "topic": "Reverse engineering",
+      "created": "2026-11-30"
+    },
+    {
+      "name": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+      "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+      "desc": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
+      "stars": 155,
+      "lang": "",
+      "topic": "Local LLM",
+      "created": "2026-12-05"
+    },
+    {
+      "name": "Offgrid-Research/awesome-abliterated-models",
+      "url": "https://github.com/Offgrid-Research/awesome-abliterated-models",
+      "desc": "Abliterated and uncensored AI models: Kimi K3.1 Pro, DeepSeek 1017, GLM 5.3, Gemma and Qwen. Compare benchmarks and find Hugging Face weights, Heretic builds, GGUF, FP8 and MLX downloads.",
+      "stars": 130,
+      "lang": "Python",
+      "topic": "Local LLM",
+      "created": "2026-12-02"
+    },
+    {
+      "name": "Andymas82/QianNiao-FH8616-Camera-Research",
+      "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
+      "desc": "Reverse engineering a $6 Wi-Fi PTZ camera. RTSP, ONVIF, embedded Linux, built-in AI features, hidden commands, firmware research and fully local control",
+      "stars": 108,
+      "lang": "C",
+      "topic": "Reverse engineering",
+      "created": "2026-12-01"
+    },
+    {
+      "name": "iampaulc/open-camera-firmware",
+      "url": "https://github.com/iampaulc/open-camera-firmware",
+      "desc": "Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera firmwares (135 verified models).",
+      "stars": 74,
       "lang": "JavaScript",
       "topic": "Reverse engineering",
-      "created": "2026-11-25"
+      "created": "2026-11-30"
     },
     {
-      "name": "Root0ne/gguf-radar",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "stars": 498,
+      "name": "UCSC-VLAA/OpenEmbed",
+      "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+      "desc": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
+      "stars": 58,
       "lang": "Python",
-      "topic": "Malware analysis",
-      "created": "2026-11-27"
-    },
-    {
-      "name": "teakcode837/skyrim-together-multiplayer",
-      "url": "https://github.com/teakcode837/skyrim-together-multiplayer",
-      "desc": "Free open-source Skyrim multiplayer mod for Windows | Play Skyrim Special Edition online with friends",
-      "stars": 463,
-      "lang": "C++",
-      "topic": "Reverse engineering",
-      "created": "2026-11-29"
-    },
-    {
-      "name": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
-      "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
-      "desc": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
-      "stars": 461,
-      "lang": "C++",
-      "topic": "Reverse engineering",
-      "created": "2026-11-29"
-    },
-    {
-      "name": "MathewJames044/ai-api-proxy",
-      "url": "https://github.com/MathewJames044/ai-api-proxy",
-      "desc": "AI API Proxy: Unified Endpoint Router for Multi-Model AI Request Management",
-      "stars": 216,
-      "lang": "HTML",
-      "topic": "Local LLM",
-      "created": "2026-11-26"
-    },
-    {
-      "name": "kolline17-cell/noid-privacy-hardening-tool",
-      "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
-      "desc": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
-      "stars": 213,
-      "lang": "HTML",
-      "topic": "Cybersecurity",
-      "created": "2026-11-26"
-    },
-    {
-      "name": "khalilur14103026/crypto-accumulation-scanner",
-      "url": "https://github.com/khalilur14103026/crypto-accumulation-scanner",
-      "desc": "Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
-      "stars": 211,
-      "lang": "HTML",
       "topic": "RAG",
-      "created": "2026-11-26"
-    },
-    {
-      "name": "CabreraDTM/repdix-telegram-database-bot",
-      "url": "https://github.com/CabreraDTM/repdix-telegram-database-bot",
-      "desc": "Repdix Telegram Database Bot - Community-Driven SQL Orchestrator with Local LLM Power",
-      "stars": 210,
-      "lang": "HTML",
-      "topic": "OSINT",
-      "created": "2026-11-26"
-    },
-    {
-      "name": "Niruthiya04/echomind-voice-assistant",
-      "url": "https://github.com/Niruthiya04/echomind-voice-assistant",
-      "desc": "EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG",
-      "stars": 210,
-      "lang": "HTML",
-      "topic": "Local LLM",
-      "created": "2026-11-26"
+      "created": "2026-12-01"
     }
   ]
 }
