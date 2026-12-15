@@ -1,184 +1,193 @@
 {
   "cves": [
     {
-      "id": "CVE-2026-145693",
+      "id": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary…",
+      "added": "2026-12-11",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an…",
+      "added": "2026-12-10",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS…",
+      "added": "2026-12-10",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected…",
+      "added": "2026-12-10",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-105519",
       "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by…",
-      "added": "2026-12-07",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation…",
+      "added": "2026-12-10",
       "ransom": false
     },
     {
-      "id": "CVE-2026-139934",
+      "id": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a…",
+      "added": "2026-12-09",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in…",
+      "added": "2026-12-09",
+      "ransom": false
+    },
+    {
+      "id": "CVE-2026-142748",
       "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform…",
-      "added": "2026-12-04",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server.…",
-      "added": "2026-12-04",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to…",
-      "added": "2026-12-04",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "added": "2026-12-03",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-125160",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "name": "TYPO3 CMS Information Disclosure Vulnerability",
-      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of…",
-      "added": "2026-11-30",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from…",
-      "added": "2026-11-30",
-      "ransom": false
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path…",
+      "added": "2026-12-09",
+      "ransom": true
     }
   ],
   "ai": [
     {
-      "id": "2611.41659",
-      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "upvotes": 282,
-      "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through…",
-      "date": "2026-12-04"
+      "id": "2612.05429",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "upvotes": 194,
+      "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar…",
+      "date": "2026-12-08"
     },
     {
-      "id": "2612.00725",
-      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "upvotes": 238,
-      "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act…",
-      "date": "2026-12-04"
+      "id": "2612.11844",
+      "title": "Coding2Anything",
+      "upvotes": 160,
+      "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by…",
+      "date": "2026-12-10"
     },
     {
-      "id": "2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "upvotes": 219,
-      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the…",
-      "date": "2026-12-03"
+      "id": "2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "upvotes": 120,
+      "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear…",
+      "date": "2026-12-08"
     },
     {
-      "id": "2612.02442",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "upvotes": 191,
-      "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on…",
-      "date": "2026-12-02"
+      "id": "2612.16318",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "upvotes": 114,
+      "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining…",
+      "date": "2026-12-14"
     },
     {
-      "id": "2612.03907",
-      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-      "upvotes": 135,
-      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is…",
-      "date": "2026-12-04"
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "upvotes": 106,
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic…",
+      "date": "2026-12-11"
     },
     {
-      "id": "2612.02428",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "upvotes": 124,
-      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it…",
-      "date": "2026-12-02"
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "upvotes": 98,
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation.…",
+      "date": "2026-12-11"
     }
   ],
   "cyber": [
     {
-      "id": "2612.04847",
-      "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
-      "authors": "Mukesh Mani Tripathi, Damodar Dhital, Himal Aryal",
-      "published": "2026-12-03",
-      "summary": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising…"
+      "id": "2612.16746",
+      "title": "From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models",
+      "authors": "Anagha S Nair, Vignesh Kumar Kembu, K V Riya et al.",
+      "published": "2026-12-10",
+      "summary": "Static malware analysis demands substantial reverse engineering expertise to manually inspect decompiled code and infer adversarial intent. While Large Language Models (LLMs) show promise in automated code comprehension, their…"
     },
     {
-      "id": "2612.06106",
-      "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
-      "authors": "Krishna Upadhyay, Daniel Liu, A. B. Siddique et al.",
-      "published": "2026-12-03",
-      "summary": "Software that relies on public-key cryptography must migrate to post-quantum cryptography (PQC). Migration requires changes to how software generates and encodes keys, which algorithms it offers to peers, and how it derives…"
+      "id": "2612.15364",
+      "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "authors": "Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera et al.",
+      "published": "2026-12-09",
+      "summary": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often…"
     },
     {
-      "id": "2612.05620",
-      "title": "The Binary Speaks: Fine-Tuning a Vision-Language Model to Identify and Describe Malware from its Bytes",
-      "authors": "Saraga Sakthidharan, Naveen P J, Nandakrishna Giri et al.",
-      "published": "2026-12-03",
-      "summary": "Malware volumes demand analysis tools that scale beyond manual triage. We present an agentic pipeline in which two LLM agents analyse VirusTotal and FLARE CAPA data and a gemini-3.1-flash-lite based judge agent merges their…"
+      "id": "2612.18837",
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "authors": "Yi-Kai Yang, Pei-Cing Huang, Ci-Siang Chen et al.",
+      "published": "2026-12-11",
+      "summary": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare…"
     },
     {
-      "id": "2612.04546",
-      "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
-      "authors": "HyungSeok Han, Dongkwan Kim, Eunsoo Kim et al.",
-      "published": "2026-12-02",
-      "summary": "Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, requires examining code from multiple security perspectives, which raises three…"
+      "id": "2612.16247",
+      "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+      "authors": "Abdullah Arafat Miah, Navid Khoshavi, Yu Bi",
+      "published": "2026-12-10",
+      "summary": "Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language…"
     },
     {
-      "id": "2612.07555",
-      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
-      "authors": "Ahmad Mohammadi, Ivan Habernal",
-      "published": "2026-12-04",
-      "summary": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together…"
+      "id": "2612.15812",
+      "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+      "authors": "Yuefeng Peng, Akshay Mehra, Amir Houmansadr et al.",
+      "published": "2026-12-09",
+      "summary": "Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal compliance. Machine unlearning has been proposed to erase such…"
     },
     {
-      "id": "2612.06885",
-      "title": "Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms",
-      "authors": "Mohammad Shafayet Jamil Hossain, A. B. M. Kamrul Islam Riad, Mohammad Ishtiaque Khan et al.",
-      "published": "2026-12-04",
-      "summary": "Large language model (LLM) agents are increasingly used in cybersecurity, but their ability to improve intrusion detection remains unclear. This study evaluates five machine learning models using the CICIDS2017 dataset…"
+      "id": "2612.18849",
+      "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+      "authors": "Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha et al.",
+      "published": "2026-12-11",
+      "summary": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely…"
     }
   ],
   "classics": [
     {
-      "id": "2012.07805",
-      "title": "Extracting Training Data from Large Language Models",
-      "authors": "Nicholas Carlini, Florian Tramer, Eric Wallace et al.",
-      "published": "2020-12-14",
-      "summary": "It has become common to publish large (billion parameter) language models that have been trained on private datasets. This paper demonstrates that in such settings, an adversary can perform a training data extraction attack to…",
+      "id": "2302.12173",
+      "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "authors": "Kai Greshake, Sahar Abdelnabi, Shailesh Mishra et al.",
+      "published": "2023-02-23",
+      "summary": "Large Language Models (LLMs) are increasingly being integrated into various applications. The functionalities of recent LLMs can be flexibly modulated via natural language prompts. This renders them susceptible to targeted…",
       "domain": "cyber",
-      "year": "2020",
+      "year": "2023",
       "why": {
-        "en": "Showing that large language models can leak verbatim training data.",
-        "es": "Demuestra que los grandes modelos de lenguaje pueden filtrar datos de entrenamiento literales."
+        "en": "The paper that introduced indirect prompt injection against LLM-integrated apps.",
+        "es": "El artículo que presentó la inyección indirecta de prompts contra aplicaciones con LLM."
       }
     },
     {
-      "id": "2004.04906",
-      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
-      "authors": "Vladimir Karpukhin, Barlas Oğuz, Sewon Min et al.",
-      "published": "2020-04-10",
-      "summary": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that…",
+      "id": "2005.14165",
+      "title": "Language Models are Few-Shot Learners",
+      "authors": "Tom B. Brown, Benjamin Mann, Nick Ryder et al.",
+      "published": "2020-05-28",
+      "summary": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method…",
       "domain": "ai",
       "year": "2020",
       "why": {
-        "en": "Dense Passage Retrieval: dense vectors beat keyword search for open-domain QA.",
-        "es": "Dense Passage Retrieval: los vectores densos superan a la búsqueda por palabras en preguntas abiertas."
+        "en": "GPT-3 and few-shot in-context learning.",
+        "es": "GPT-3 y el aprendizaje en contexto con pocos ejemplos."
       }
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-15"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "curated": [
     {
       "id": "vulnerable-week-2026",
@@ -181,85 +181,85 @@
   ],
   "auto": [
     {
-      "name": "atomsprout/vphone-windows",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "stars": 864,
-      "lang": "PowerShell",
-      "topic": "Reverse engineering",
-      "created": "2026-12-06"
-    },
-    {
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "stars": 290,
-      "lang": "Rust",
-      "topic": "Reverse engineering",
-      "created": "2026-12-07"
-    },
-    {
-      "name": "liebridunin1973/meshmuse",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "stars": 271,
-      "lang": "",
-      "topic": "Local LLM",
-      "created": "2026-12-07"
-    },
-    {
-      "name": "maam00/fujikit",
-      "url": "https://github.com/maam00/fujikit",
-      "desc": "Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.",
-      "stars": 240,
-      "lang": "Swift",
-      "topic": "Reverse engineering",
-      "created": "2026-11-30"
-    },
-    {
-      "name": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
-      "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
-      "desc": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
-      "stars": 155,
-      "lang": "",
-      "topic": "Local LLM",
-      "created": "2026-12-05"
-    },
-    {
-      "name": "Offgrid-Research/awesome-abliterated-models",
-      "url": "https://github.com/Offgrid-Research/awesome-abliterated-models",
-      "desc": "Abliterated and uncensored AI models: Kimi K3.1 Pro, DeepSeek 1017, GLM 5.3, Gemma and Qwen. Compare benchmarks and find Hugging Face weights, Heretic builds, GGUF, FP8 and MLX downloads.",
-      "stars": 130,
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 6648,
       "lang": "Python",
       "topic": "Local LLM",
-      "created": "2026-12-02"
+      "created": "2026-12-10"
     },
     {
-      "name": "Andymas82/QianNiao-FH8616-Camera-Research",
-      "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
-      "desc": "Reverse engineering a $6 Wi-Fi PTZ camera. RTSP, ONVIF, embedded Linux, built-in AI features, hidden commands, firmware research and fully local control",
-      "stars": 108,
-      "lang": "C",
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "stars": 580,
+      "lang": "Python",
       "topic": "Reverse engineering",
-      "created": "2026-12-01"
+      "created": "2026-12-12"
     },
     {
-      "name": "iampaulc/open-camera-firmware",
-      "url": "https://github.com/iampaulc/open-camera-firmware",
-      "desc": "Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera firmwares (135 verified models).",
-      "stars": 74,
-      "lang": "JavaScript",
-      "topic": "Reverse engineering",
-      "created": "2026-11-30"
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+      "stars": 406,
+      "lang": "Swift",
+      "topic": "Local LLM",
+      "created": "2026-12-08"
     },
     {
-      "name": "UCSC-VLAA/OpenEmbed",
-      "url": "https://github.com/UCSC-VLAA/OpenEmbed",
-      "desc": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-      "stars": 58,
+      "name": "priyankavergadia/fde-cookbook",
+      "url": "https://github.com/priyankavergadia/fde-cookbook",
+      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+      "stars": 200,
       "lang": "Python",
       "topic": "RAG",
-      "created": "2026-12-01"
+      "created": "2026-12-11"
+    },
+    {
+      "name": "ThinkOffApp/tensorfold-android",
+      "url": "https://github.com/ThinkOffApp/tensorfold-android",
+      "desc": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+      "stars": 151,
+      "lang": "Java",
+      "topic": "Local LLM",
+      "created": "2026-12-08"
+    },
+    {
+      "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+      "desc": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+      "stars": 121,
+      "lang": "",
+      "topic": "RAG",
+      "created": "2026-12-09"
+    },
+    {
+      "name": "Loop16-art/specialk-windows-game-mod-framework",
+      "url": "https://github.com/Loop16-art/specialk-windows-game-mod-framework",
+      "desc": "Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
+      "stars": 117,
+      "lang": "C++",
+      "topic": "Reverse engineering",
+      "created": "2026-12-12"
+    },
+    {
+      "name": "syeddanishhashmi16-sudo/official-youtube-channels-list",
+      "url": "https://github.com/syeddanishhashmi16-sudo/official-youtube-channels-list",
+      "desc": "Scan categorized official YouTube channels and follow direct page links.",
+      "stars": 109,
+      "lang": "HTML",
+      "topic": "Cybersecurity",
+      "created": "2026-12-09"
+    },
+    {
+      "name": "R3DRUN3/loop",
+      "url": "https://github.com/R3DRUN3/loop",
+      "desc": "Kubernetes-Native Agentic Offensive Framework",
+      "stars": 104,
+      "lang": "Python",
+      "topic": "Cybersecurity",
+      "created": "2026-12-10"
     }
   ]
 }
