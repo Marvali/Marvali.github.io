@@ -2,6 +2,50 @@
   "updated": "2026-12-15",
   "curated": [
     {
+      "id": "cisa-kev-22-2026-12-16",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
+      "tag": { "en": "Exploited vulnerabilities", "es": "Vulnerabilidades explotadas" },
+      "date": "2026-12-16",
+      "note": {
+        "en": "CISA put 22 flaws with evidence of active exploitation into its KEV catalog in a single alert, among them Cisco Secure Firewall ASA/FTD, SAP NetWeaver, F5 BIG-IP, Fortinet FortiWeb, two in Veeam Service Provider Console and one in Windows. Security Affairs reports that US federal agencies must fix 18 of them by 19 December and the other four by 30 December.",
+        "es": "La CISA metió de golpe en su catálogo KEV 22 fallos que ya se están explotando, entre ellos Cisco Secure Firewall ASA/FTD, SAP NetWeaver, F5 BIG-IP, Fortinet FortiWeb, dos de Veeam Service Provider Console y uno de Windows. Según Security Affairs, las agencias federales de EE. UU. deben corregir 18 antes del 19 de diciembre y los otros cuatro antes del 30."
+      }
+    },
+    {
+      "id": "woolworths-2026-12",
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores (AP)",
+      "url": "https://www.adn.com/business-economy/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "tag": { "en": "Attack", "es": "Ataque" },
+      "date": "2026-12-16",
+      "note": {
+        "en": "Two intrusions, on 4 and 8 December, pushed Australia's largest supermarket chain to switch off systems to contain them. Online shopping is halted in Australia and New Zealand, stores have gaps on the shelves, and the company told the ASX the hit so far is about A$180 million. AP reports that records of about 14 million Australian customers were exposed.",
+        "es": "Dos intrusiones, el 4 y el 8 de diciembre, obligaron a la mayor cadena de supermercados de Australia a apagar sistemas para contenerlas. La compra online está parada en Australia y Nueva Zelanda, faltan productos en las tiendas y la empresa comunicó a la bolsa australiana un impacto de unos 180 millones de dólares australianos. Según AP, quedaron expuestos los datos de unos 14 millones de clientes australianos."
+      }
+    },
+    {
+      "id": "metlife-2026-12",
+      "title": "MetLife confirms data breach after November cyberattack (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "tag": { "en": "Breach", "es": "Brecha" },
+      "date": "2026-12-15",
+      "note": {
+        "en": "In a filing with the SEC, the insurer said a cyberattack on 18 November exposed information in its US group benefits portal, although it did not stop it from paying benefits. It has not said what data was taken or how many people it will notify.",
+        "es": "En un escrito a la SEC, la aseguradora reconoció que un ciberataque del 18 de noviembre expuso información de su portal de beneficios para empresas en EE. UU., aunque no le impidió seguir pagando las prestaciones. No ha dicho qué datos se llevaron ni a cuántas personas avisará."
+      }
+    },
+    {
+      "id": "akira-takedown-2026-12",
+      "title": "U.S. and Foreign Partners Disrupt One of the World's Largest Ransomware Networks (DOJ)",
+      "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "tag": { "en": "Ransomware", "es": "Ransomware" },
+      "date": "2026-12-14",
+      "note": {
+        "en": "The FBI, Europol, Eurojust and a dozen other countries' police went after the Akira ransomware group: one arrest in Romania, more than 300 servers and domains seized or disrupted and about $3 million in USDT frozen. The Justice Department links Akira to at least 1,830 attacks in the US and roughly $400 million paid in ransoms.",
+        "es": "El FBI, Europol, Eurojust y la policía de una docena de países fueron a por el grupo de ransomware Akira: una detención en Rumanía, más de 300 servidores y dominios incautados o inutilizados y unos 3 millones de dólares en USDT intervenidos. El Departamento de Justicia atribuye a Akira al menos 1.830 ataques en EE. UU. y unos 400 millones pagados en rescates."
+      }
+    },
+    {
       "id": "vulnerable-week-2026",
       "title": {
         "en": "The most vulnerable week in internet history",

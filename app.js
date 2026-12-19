@@ -4,10 +4,10 @@ const UI = {
     nav_projects: "Projects", nav_cv: "CV", nav_contact: "Contact",
     hero_eyebrow: "// portfolio · 2026",
     hero_h1a: "Isaac Marval", hero_h1b: "Security · AI · Software",
-    hero_lead: "Software developer with a cybersecurity and applied AI background. Information Systems Engineering at Universidad de Alcalá.",
+    hero_lead: "Information Systems engineer and Higher Technician in Telecom & Computer Systems. I work in cybersecurity at Deloitte, in third-party risk management (TPRM), and build applied AI systems.",
     cta_projects: "Explore projects", cta_cv: "Download CV (PDF)", scroll: "scroll ↓",
     projects_title: "Selected projects", cv_title: "Curriculum",
-    contact_title: "Contact", contact_lead: "Open to internships and collaborations.",
+    contact_title: "Contact", contact_lead: "Open to collaborations.",
     code: "View code on GitHub ↗", wip: "In progress", nocode: "Course work — no public repository",
     nav_news: "News", news_title: "News & finds", news_curated: "Picked by me", news_auto: "Trending on GitHub this week",
     news_updated: "Updated", news_empty: "Nothing new yet — the list refreshes every Monday.", news_open: "Open on GitHub ↗",
@@ -24,10 +24,10 @@ const UI = {
     nav_projects: "Proyectos", nav_cv: "CV", nav_contact: "Contacto",
     hero_eyebrow: "// portfolio · 2026",
     hero_h1a: "Isaac Marval", hero_h1b: "Seguridad · IA · Software",
-    hero_lead: "Desarrollador de software con experiencia en ciberseguridad e IA aplicada. Ingeniería de Sistemas de Información en la Universidad de Alcalá.",
+    hero_lead: "Ingeniero de sistemas de información y Técnico Superior en Telecomunicaciones e Informática. Trabajo en ciberseguridad en Deloitte, en gestión de riesgo de terceros (TPRM), y construyo sistemas de IA aplicada.",
     cta_projects: "Explorar proyectos", cta_cv: "Descargar CV (PDF)", scroll: "desliza ↓",
     projects_title: "Proyectos seleccionados", cv_title: "Currículum",
-    contact_title: "Contacto", contact_lead: "Abierto a prácticas y colaboraciones.",
+    contact_title: "Contacto", contact_lead: "Abierto a colaboraciones.",
     code: "Ver código en GitHub ↗", wip: "En curso", nocode: "Trabajo académico — sin repositorio público",
     nav_news: "Noticias", news_title: "Noticias y hallazgos", news_curated: "Selección propia", news_auto: "Tendencias de GitHub esta semana",
     news_updated: "Actualizado", news_empty: "Todavía nada nuevo: la lista se actualiza cada lunes.", news_open: "Abrir en GitHub ↗",
@@ -45,7 +45,7 @@ const UI = {
 const BASE = "https://github.com/Marvali/";
 const PROJECTS = [
   { hue: 275, wip: true,
-    title: { en: "Thesis: Secure On-Premise LLM", es: "TFG: LLM seguro on-premise" },
+    title: { en: "Secure On-Premise LLM", es: "LLM seguro on-premise" },
     tag: { en: "Query confidential documents without data leaving", es: "Consulta documentos confidenciales sin que los datos salgan" },
     desc: {
       en: "A self-hosted LLM with a hybrid RAG pipeline (BM25 keyword search + dense vector retrieval) so organizations can query internal documents without data ever leaving their infrastructure. Security scope: offline inference, document-level access control at retrieval time, audit logging, and testing against prompt injection and sensitive-data leakage.",
@@ -138,31 +138,31 @@ const PROJECTS = [
 /* CV */
 const CV = {
   en: [
-    { wide: true, h: "Profile", items: [{ t: "Software Development · Cybersecurity · Applied AI", s: "I'm a software developer with an Information Systems Engineering background and hands-on cybersecurity experience. I build applications end to end in Python, Java and SQL, from REST APIs (FastAPI) and databases to full-stack web apps and applied AI systems. On the security side, I come from cyber threat intelligence: OSINT investigations, OPSEC-hardened research environments and systems administration. Right now I'm building a secure, on-premise LLM system for confidential document analysis." }] },
-    { h: "Education", items: [{ t: "BSc Information Systems Engineering", s: "Universidad de Alcalá · 2022 – 2027 · coursework completed, thesis in progress" }, { t: "Higher Technician, Telecom & Computer Systems", s: "Salesianos de Atocha, Madrid · 2020 – 2022" }] },
-    { h: "Experience", items: [{ t: "Cyber Threat Intelligence Intern (OSINT)", s: "Qintegra · 2022 · OSINT monitoring and strategic reports; sock-puppet personas under strict OPSEC (Tails, segregated networks); forensic acquisition fundamentals" }, { t: "IT Technician (Internship)", s: "OpenSpring S.L. / Datatronics · 2022 · VMs, servers, VoIP, technical support" }] },
+    { wide: true, h: "Profile", items: [{ t: "Software Development · Cybersecurity · Applied AI", s: "I'm an Information Systems engineer working in cybersecurity at Deloitte, in third-party risk management (TPRM). I build applications end to end in Python, Java and SQL, from REST APIs (FastAPI) and databases to full-stack web apps and applied AI systems. On the security side, I come from cyber threat intelligence: OSINT investigations, OPSEC-hardened research environments and systems administration. Right now I'm building a secure, on-premise LLM system for confidential document analysis." }] },
+    { h: "Education", items: [{ t: "BSc Information Systems Engineering", s: "Universidad de Alcalá · 2022 – 2027" }, { t: "Higher Technician, Telecom & Computer Systems", s: "Salesianos de Atocha, Madrid · 2020 – 2022" }] },
+    { h: "Experience", items: [{ t: "Cybersecurity · Third-Party Risk Management (internship)", s: "Deloitte · present · vendor security risk assessment: criticality tiering, control questionnaires by domain, review of evidence (policies, ISO 27001, SOC 2 and ENS certifications, audits, pentests), findings and remediation plans; DORA, NIS2, GDPR, ISO 27001/27036" }, { t: "Cyber Threat Intelligence Intern (OSINT)", s: "Qintegra · 2022 · OSINT monitoring and strategic reports; sock-puppet personas under strict OPSEC (Tails, segregated networks); forensic acquisition fundamentals" }, { t: "IT Technician (Internship)", s: "OpenSpring S.L. / Datatronics · 2022 · VMs, servers, VoIP, technical support" }] },
     { h: "Skills", items: [
       { t: "Languages", s: "Python, Java, C++, SQL, JavaScript, MATLAB, Bash, PowerShell, HTML, CSS" },
       { t: "Software engineering", s: "OOP, UML, REST APIs (FastAPI), full-stack web, concurrent & distributed programming (Java threads, RMI), unit & black-box testing, Git, GitHub, Jira" },
       { t: "Data", s: "PostgreSQL, relational data modeling, Power BI (data cleaning, dashboards), NumPy" },
       { t: "AI & LLMs", s: "LLMs, generative AI, RAG, on-premise LLM deployment, prompt engineering, machine learning (k-NN, SVM, neural networks, k-means), evolutionary algorithms, computer vision" },
       { t: "AI-assisted development", s: "Claude Code (subagents, hooks, MCP, skills), GitHub Copilot, Codex" },
-      { t: "Security", s: "OSINT, cyber threat intelligence, OPSEC (sock puppets, Tails, compartmentalized identities), forensic acquisition (disk imaging, hash verification), network security, Tor, Wireshark, Nmap (basic)" },
+      { t: "Security", s: "Third-party risk management (TPRM), OSINT, cyber threat intelligence, OPSEC (sock puppets, Tails, compartmentalized identities), forensic acquisition (disk imaging, hash verification), network security, Tor, Wireshark, Nmap (basic)" },
       { t: "Systems & networking", s: "Linux, Windows, Docker, virtualization, server administration, TCP/IP, routing & switching" }] },
     { h: "Certifications", items: [{ t: "Cisco CCNA (Switching, Routing & Wireless), CCNAv7, IT Essentials", s: "Power BI basic course" }] },
     { h: "Languages", items: [{ t: "Spanish", s: "Native" }, { t: "English", s: "C1" }] }
   ],
   es: [
-    { wide: true, h: "Perfil", items: [{ t: "Desarrollo de software · Ciberseguridad · IA aplicada", s: "Soy desarrollador de software, con formación en Ingeniería de Sistemas de Información y experiencia práctica en ciberseguridad. Construyo aplicaciones de principio a fin en Python, Java y SQL, desde APIs REST (FastAPI) y bases de datos hasta aplicaciones web full-stack y sistemas de IA aplicada. En seguridad vengo de la inteligencia de amenazas: investigaciones OSINT, entornos de investigación con OPSEC reforzado y administración de sistemas. Ahora mismo desarrollo un sistema LLM seguro y on-premise para analizar documentos confidenciales." }] },
-    { h: "Formación", items: [{ t: "Grado en Ingeniería de Sistemas de Información", s: "Universidad de Alcalá · 2022 – 2027 · asignaturas completadas, TFG en curso" }, { t: "Técnico Superior en Telecomunicaciones e Informática", s: "Salesianos de Atocha, Madrid · 2020 – 2022" }] },
-    { h: "Experiencia", items: [{ t: "Becario de Cyber Threat Intelligence (OSINT)", s: "Qintegra · 2022 · monitorización OSINT e informes estratégicos; perfiles sock-puppet con OPSEC estricto (Tails, redes segregadas); fundamentos de adquisición forense" }, { t: "Técnico informático (prácticas)", s: "OpenSpring S.L. / Datatronics · 2022 · VMs, servidores, VoIP, soporte técnico" }] },
+    { wide: true, h: "Perfil", items: [{ t: "Desarrollo de software · Ciberseguridad · IA aplicada", s: "Soy ingeniero de sistemas de información y trabajo en ciberseguridad en Deloitte, en gestión de riesgo de terceros (TPRM). Construyo aplicaciones de principio a fin en Python, Java y SQL, desde APIs REST (FastAPI) y bases de datos hasta aplicaciones web full-stack y sistemas de IA aplicada. En seguridad vengo de la inteligencia de amenazas: investigaciones OSINT, entornos de investigación con OPSEC reforzado y administración de sistemas. Ahora mismo desarrollo un sistema LLM seguro y on-premise para analizar documentos confidenciales." }] },
+    { h: "Formación", items: [{ t: "Grado en Ingeniería de Sistemas de Información", s: "Universidad de Alcalá · 2022 – 2027" }, { t: "Técnico Superior en Telecomunicaciones e Informática", s: "Salesianos de Atocha, Madrid · 2020 – 2022" }] },
+    { h: "Experiencia", items: [{ t: "Ciberseguridad · Third-Party Risk Management (prácticas)", s: "Deloitte · actualidad · evaluación del riesgo de seguridad de proveedores: clasificación por criticidad, cuestionarios de controles por dominios, análisis de evidencias (políticas, certificaciones ISO 27001, SOC 2 y ENS, auditorías, pentests), hallazgos y planes de remediación; DORA, NIS2, RGPD, ISO 27001/27036" }, { t: "Becario de Cyber Threat Intelligence (OSINT)", s: "Qintegra · 2022 · monitorización OSINT e informes estratégicos; perfiles sock-puppet con OPSEC estricto (Tails, redes segregadas); fundamentos de adquisición forense" }, { t: "Técnico informático (prácticas)", s: "OpenSpring S.L. / Datatronics · 2022 · VMs, servidores, VoIP, soporte técnico" }] },
     { h: "Habilidades", items: [
       { t: "Lenguajes", s: "Python, Java, C++, SQL, JavaScript, MATLAB, Bash, PowerShell, HTML, CSS" },
       { t: "Ingeniería del software", s: "POO, UML, APIs REST (FastAPI), desarrollo web full-stack, programación concurrente y distribuida (hilos Java, RMI), pruebas unitarias y de caja negra, Git, GitHub, Jira" },
       { t: "Datos", s: "PostgreSQL, modelado relacional, Power BI (limpieza de datos, dashboards), NumPy" },
       { t: "IA y LLM", s: "LLM, IA generativa, RAG, despliegue de LLM on-premise, prompt engineering, machine learning (k-NN, SVM, redes neuronales, k-means), algoritmos evolutivos, visión artificial" },
       { t: "Desarrollo asistido por IA", s: "Claude Code (subagentes, hooks, MCP, skills), GitHub Copilot, Codex" },
-      { t: "Seguridad", s: "OSINT, inteligencia de amenazas, OPSEC (sock puppets, Tails, identidades compartimentadas), adquisición forense (clonado de discos, verificación por hash), seguridad de redes, Tor, Wireshark, Nmap (básico)" },
+      { t: "Seguridad", s: "Gestión de riesgo de terceros (TPRM), OSINT, inteligencia de amenazas, OPSEC (sock puppets, Tails, identidades compartimentadas), adquisición forense (clonado de discos, verificación por hash), seguridad de redes, Tor, Wireshark, Nmap (básico)" },
       { t: "Sistemas y redes", s: "Linux, Windows, Docker, virtualización, administración de servidores, TCP/IP, routing y switching" }] },
     { h: "Certificaciones", items: [{ t: "Cisco CCNA (Switching, Routing & Wireless), CCNAv7, IT Essentials", s: "Curso básico de Power BI" }] },
     { h: "Idiomas", items: [{ t: "Español", s: "Nativo" }, { t: "Inglés", s: "C1" }] }
