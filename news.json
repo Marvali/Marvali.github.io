@@ -1,11 +1,14 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "curated": [
     {
       "id": "cisa-kev-22-2026-12-16",
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
       "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/436ab52",
-      "tag": { "en": "Exploited vulnerabilities", "es": "Vulnerabilidades explotadas" },
+      "tag": {
+        "en": "Exploited vulnerabilities",
+        "es": "Vulnerabilidades explotadas"
+      },
       "date": "2026-12-16",
       "note": {
         "en": "CISA put 22 flaws with evidence of active exploitation into its KEV catalog in a single alert, among them Cisco Secure Firewall ASA/FTD, SAP NetWeaver, F5 BIG-IP, Fortinet FortiWeb, two in Veeam Service Provider Console and one in Windows. Security Affairs reports that US federal agencies must fix 18 of them by 19 December and the other four by 30 December.",
@@ -16,7 +19,10 @@
       "id": "woolworths-2026-12",
       "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores (AP)",
       "url": "https://www.adn.com/business-economy/2026/12/15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-      "tag": { "en": "Attack", "es": "Ataque" },
+      "tag": {
+        "en": "Attack",
+        "es": "Ataque"
+      },
       "date": "2026-12-16",
       "note": {
         "en": "Two intrusions, on 4 and 8 December, pushed Australia's largest supermarket chain to switch off systems to contain them. Online shopping is halted in Australia and New Zealand, stores have gaps on the shelves, and the company told the ASX the hit so far is about A$180 million. AP reports that records of about 14 million Australian customers were exposed.",
@@ -27,7 +33,10 @@
       "id": "metlife-2026-12",
       "title": "MetLife confirms data breach after November cyberattack (TechCrunch)",
       "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-      "tag": { "en": "Breach", "es": "Brecha" },
+      "tag": {
+        "en": "Breach",
+        "es": "Brecha"
+      },
       "date": "2026-12-15",
       "note": {
         "en": "In a filing with the SEC, the insurer said a cyberattack on 18 November exposed information in its US group benefits portal, although it did not stop it from paying benefits. It has not said what data was taken or how many people it will notify.",
@@ -38,7 +47,10 @@
       "id": "akira-takedown-2026-12",
       "title": "U.S. and Foreign Partners Disrupt One of the World's Largest Ransomware Networks (DOJ)",
       "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
-      "tag": { "en": "Ransomware", "es": "Ransomware" },
+      "tag": {
+        "en": "Ransomware",
+        "es": "Ransomware"
+      },
       "date": "2026-12-14",
       "note": {
         "en": "The FBI, Europol, Eurojust and a dozen other countries' police went after the Akira ransomware group: one arrest in Romania, more than 300 servers and domains seized or disrupted and about $3 million in USDT frozen. The Justice Department links Akira to at least 1,830 attacks in the US and roughly $400 million paid in ransoms.",
@@ -225,85 +237,85 @@
   ],
   "auto": [
     {
-      "name": "51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 6648,
+      "name": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "desc": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows an",
+      "stars": 551,
       "lang": "Python",
       "topic": "Local LLM",
-      "created": "2026-12-10"
+      "created": "2026-12-15"
     },
     {
-      "name": "Exploit-Garbage/Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "stars": 580,
+      "name": "pedro-wright/marmoset-hexels-4",
+      "url": "https://github.com/pedro-wright/marmoset-hexels-4",
+      "desc": "Marmoset Hexels 4 brings the studio's grid-based vector art tool to Windows illustrators, with polygonal tiling and pixel-perfect isometric canvas controls.",
+      "stars": 394,
+      "lang": "Rust",
+      "topic": "Reverse engineering",
+      "created": "2026-12-15"
+    },
+    {
+      "name": "commithillproxy/arturia-augmented-voices",
+      "url": "https://github.com/commithillproxy/arturia-augmented-voices",
+      "desc": "Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.",
+      "stars": 392,
+      "lang": "Rust",
+      "topic": "RAG",
+      "created": "2026-12-15"
+    },
+    {
+      "name": "JoasASantos/artex-arsenal-kit",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "stars": 389,
       "lang": "Python",
       "topic": "Reverse engineering",
-      "created": "2026-12-12"
+      "created": "2026-12-18"
     },
     {
-      "name": "ThinkOffApp/tensorfold-iphone",
-      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-      "desc": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-      "stars": 406,
-      "lang": "Swift",
-      "topic": "Local LLM",
-      "created": "2026-12-08"
-    },
-    {
-      "name": "priyankavergadia/fde-cookbook",
-      "url": "https://github.com/priyankavergadia/fde-cookbook",
-      "desc": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-      "stars": 200,
-      "lang": "Python",
-      "topic": "RAG",
-      "created": "2026-12-11"
-    },
-    {
-      "name": "ThinkOffApp/tensorfold-android",
-      "url": "https://github.com/ThinkOffApp/tensorfold-android",
-      "desc": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-      "stars": 151,
-      "lang": "Java",
-      "topic": "Local LLM",
-      "created": "2026-12-08"
-    },
-    {
-      "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
-      "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-      "desc": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-      "stars": 121,
-      "lang": "",
-      "topic": "RAG",
-      "created": "2026-12-09"
-    },
-    {
-      "name": "Loop16-art/specialk-windows-game-mod-framework",
-      "url": "https://github.com/Loop16-art/specialk-windows-game-mod-framework",
-      "desc": "Windows PC gaming modding framework for graphics enhancement, DirectX customization, HDR, framerate fixes and latency analysis.",
-      "stars": 117,
-      "lang": "C++",
-      "topic": "Reverse engineering",
-      "created": "2026-12-12"
-    },
-    {
-      "name": "syeddanishhashmi16-sudo/official-youtube-channels-list",
-      "url": "https://github.com/syeddanishhashmi16-sudo/official-youtube-channels-list",
-      "desc": "Scan categorized official YouTube channels and follow direct page links.",
-      "stars": 109,
-      "lang": "HTML",
+      "name": "Semyon487/red-giant-universe-2026",
+      "url": "https://github.com/Semyon487/red-giant-universe-2026",
+      "desc": "Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for Windows editors, adding motion graphics presets and updated film emulation looks.",
+      "stars": 389,
+      "lang": "Rust",
       "topic": "Cybersecurity",
-      "created": "2026-12-09"
+      "created": "2026-12-15"
     },
     {
-      "name": "R3DRUN3/loop",
-      "url": "https://github.com/R3DRUN3/loop",
-      "desc": "Kubernetes-Native Agentic Offensive Framework",
-      "stars": 104,
+      "name": "henryk149/langchain-ai-sdk-kit",
+      "url": "https://github.com/henryk149/langchain-ai-sdk-kit",
+      "desc": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
+      "stars": 315,
+      "lang": "JavaScript",
+      "topic": "RAG",
+      "created": "2026-12-21"
+    },
+    {
+      "name": "chang416/Qwen4-Max-Astra",
+      "url": "https://github.com/chang416/Qwen4-Max-Astra",
+      "desc": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs | 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× Prefill (435→4,005 tok/s), 0% Refusal, 0 Simplified",
+      "stars": 149,
       "lang": "Python",
+      "topic": "Local LLM",
+      "created": "2026-12-14"
+    },
+    {
+      "name": "XHToken/spark-ace-harness",
+      "url": "https://github.com/XHToken/spark-ace-harness",
+      "desc": "Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
+      "stars": 119,
+      "lang": "JavaScript",
+      "topic": "Local LLM",
+      "created": "2026-12-17"
+    },
+    {
+      "name": "midudev/brechas.es",
+      "url": "https://github.com/midudev/brechas.es",
+      "desc": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "stars": 76,
+      "lang": "TypeScript",
       "topic": "Cybersecurity",
-      "created": "2026-12-10"
+      "created": "2026-12-15"
     }
   ]
 }
