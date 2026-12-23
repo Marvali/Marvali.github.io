@@ -36,3 +36,4 @@
 }
 @media(max-width:520px){footer{gap:6px}footer nav{gap:4px}footer nav button{font-size:8.5px;letter-spacing:0;min-width:0}}
 @media(prefers-reduced-motion:reduce){.nrows li{animation:none}}
+.nmas{margin-top:2vh;font:400 12px var(--mono);letter-spacing:.065em;text-transform:uppercase;color:#f5b547}

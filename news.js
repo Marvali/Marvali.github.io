@@ -6,7 +6,7 @@ const https=u=>/^https:\/\/[^\s"<>]+$/.test(u||'')?esc(u):'#';
 const tx=v=>v&&typeof v==='object'?(v.es||v.en):v;
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
 const arx=id=>/^\d{4}\.\d{4,5}$/.test(id)?'https://arxiv.org/abs/'+id:'#';
-let NEWS={},FEEDS={},sel='curated';
+let NEWS={},FEEDS={},sel='curated',todo=false;
 
 function feeds(){
 const n=NEWS,f=FEEDS;
@@ -40,8 +40,8 @@ box.innerHTML='<div class="nwrap"><ul class="nmenu" role="tablist" aria-label="T
 all.map((f,k)=>'<li><button role="tab" data-feed="'+f.key+'" aria-selected="'+(f===fd)+'"><span>0'+(k+1)+'</span><span class="nt">'+f.title+'</span><span>'+f.items.length+'</span></button></li>').join('')+
 '</ul><div role="tabpanel"><div class="nnote"><span>'+fd.note+(fd.updated?' · Actualizado '+esc(fd.updated):'')+'</span>'+
 (fd.src?'<a target="_blank" rel="noopener" href="'+fd.src+'">Lista completa ↗</a>':'')+'</div><ul class="nrows">'+
-fd.items.slice(0,4).map((it,i)=>'<li style="--i:'+i+'"><a href="'+it.href+'"'+(it.article?' data-article="'+it.article+'"':' target="_blank" rel="noopener"')+'><small><span>'+it.tag+'</span><span>'+it.meta+'</span></small><b>'+it.title+'</b><span class="desc">'+it.desc+'</span></a></li>').join('')+
-'</ul></div></div>';
+fd.items.slice(0,todo?fd.items.length:4).map((it,i)=>'<li style="--i:'+i+'"><a href="'+it.href+'"'+(it.article?' data-article="'+it.article+'"':' target="_blank" rel="noopener"')+'><small><span>'+it.tag+'</span><span>'+it.meta+'</span></small><b>'+it.title+'</b><span class="desc">'+it.desc+'</span></a></li>').join('')+
+'</ul>'+(fd.items.length>4?'<button class="nmas" data-mas aria-expanded="'+todo+'">'+(todo?'Ver menos ↑':'Ver las '+fd.items.length+' ↓')+'</button>':'')+'</div></div>';
 }
 }
 
@@ -58,7 +58,8 @@ dlg.showModal();dlg.scrollTop=0;
 
 document.addEventListener('click',e=>{
 const t=e.target.closest('[data-feed]');
-if(t){sel=t.dataset.feed;pintar();t.closest('section')&&document.querySelector('main>section.news:not([inert]) [data-feed="'+sel+'"]')?.focus({preventScroll:true});return}
+if(e.target.closest('[data-mas]')){todo=!todo;pintar();return}
+if(t){todo=false;sel=t.dataset.feed;pintar();t.closest('section')&&document.querySelector('main>section.news:not([inert]) [data-feed="'+sel+'"]')?.focus({preventScroll:true});return}
 const a=e.target.closest('[data-article]');
 if(a){e.preventDefault();abrir(a.dataset.article)}
 });
