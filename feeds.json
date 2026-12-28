@@ -1,193 +1,175 @@
 {
   "cves": [
     {
-      "id": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup Improper Authorization Vulnerability",
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
-      "added": "2026-12-18",
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity…",
+      "added": "2026-12-23",
       "ransom": false
     },
     {
-      "id": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "added": "2026-12-18",
+      "id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account…",
+      "added": "2026-12-23",
       "ransom": false
     },
     {
-      "id": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of…",
-      "added": "2026-12-18",
+      "id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "added": "2026-12-23",
       "ransom": false
     },
     {
-      "id": "CVE-2026-146879",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to…",
-      "added": "2026-12-18",
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "added": "2026-12-23",
       "ransom": false
     },
     {
-      "id": "CVE-2026-146868",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an…",
-      "added": "2026-12-18",
+      "id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions…",
+      "added": "2026-12-22",
       "ransom": false
     },
     {
-      "id": "CVE-2026-146859",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute…",
-      "added": "2026-12-18",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-146857",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab SQL Injection Vulnerability",
-      "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection…",
-      "added": "2026-12-18",
-      "ransom": false
-    },
-    {
-      "id": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges…",
-      "added": "2026-12-18",
+      "id": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "added": "2026-12-22",
       "ransom": false
     }
   ],
   "ai": [
     {
-      "id": "2612.22573",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "upvotes": 284,
-      "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its…",
-      "date": "2026-12-16"
+      "id": "2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "upvotes": 240,
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature.…",
+      "date": "2026-12-25"
     },
     {
-      "id": "2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "upvotes": 263,
-      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which…",
-      "date": "2026-12-17"
+      "id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "upvotes": 236,
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website…",
+      "date": "2026-12-24"
     },
     {
-      "id": "2612.18501",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "upvotes": 157,
-      "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of…",
-      "date": "2026-12-15"
+      "id": "2612.37536",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "upvotes": 221,
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information…",
+      "date": "2026-12-24"
     },
     {
-      "id": "2612.23279",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "upvotes": 117,
-      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that…",
-      "date": "2026-12-18"
+      "id": "2612.34628",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "upvotes": 204,
+      "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most…",
+      "date": "2026-12-22"
     },
     {
-      "id": "2612.16318",
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "upvotes": 114,
-      "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining…",
-      "date": "2026-12-14"
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "upvotes": 191,
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback,…",
+      "date": "2026-12-25"
     },
     {
-      "id": "2612.11568",
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "upvotes": 110,
-      "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and…",
-      "date": "2026-12-17"
+      "id": "2612.18102",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "upvotes": 142,
+      "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic…",
+      "date": "2026-12-22"
     }
   ],
   "cyber": [
     {
-      "id": "2612.31206",
-      "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
-      "authors": "Wesley H. Kwan, Fabiha Neaz, Dev Mayank Thakkar et al.",
-      "published": "2026-12-18",
-      "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to…"
+      "id": "2612.36512",
+      "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+      "authors": "Mohammed Alshaalan, Miguel R. D. Rodrigues",
+      "published": "2026-12-22",
+      "summary": "Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent,…"
     },
     {
-      "id": "2612.29683",
-      "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
-      "authors": "Fozle Rabbi Shafi, Mahdieh Safarzadehvahed, M. Anwar Hossain et al.",
-      "published": "2026-12-17",
-      "summary": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic…"
+      "id": "2612.35982",
+      "title": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+      "authors": "Michele Lizzit, Marino Miculan, Vincenzo Riccio",
+      "published": "2026-12-21",
+      "summary": "Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a…"
     },
     {
-      "id": "2612.29739",
-      "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
-      "authors": "Rodolphe Picot, Ahmad Shahnejat Bushehri, Felipe Gohring de Magalhães et al.",
-      "published": "2026-12-17",
-      "summary": "The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing dormant, trigger-dependent…"
+      "id": "2612.37647",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker et al.",
+      "published": "2026-12-22",
+      "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties…"
     },
     {
-      "id": "2612.29727",
-      "title": "Defense Against Latent Adversarial Behaviors In Open-Weight LLMs",
-      "authors": "Daniel Khen, Aviv Shamsian, Ethan Fetaya",
-      "published": "2026-12-17",
-      "summary": "Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However,…"
+      "id": "2612.40465",
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "authors": "Haotian Chen",
+      "published": "2026-12-24",
+      "summary": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and…"
     },
     {
-      "id": "2612.29325",
-      "title": "Negotiation-Based Attacks on Language Model Agents",
-      "authors": "Abhimanyu Hans, Octavian Suciu, Kassem Fawaz et al.",
-      "published": "2026-12-17",
-      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on…"
+      "id": "2612.40396",
+      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+      "authors": "Wei Ma",
+      "published": "2026-12-24",
+      "summary": "LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic…"
     },
     {
-      "id": "2612.28030",
-      "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
-      "authors": "Quanchen Zou, Guojun Li, Haowen Dai et al.",
-      "published": "2026-12-17",
-      "summary": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary…"
+      "id": "2612.41037",
+      "title": "Proposed ROI: A Novel Tool for Identifying Personal Data Recipients in Organisations Leveraging LLMs",
+      "authors": "Oula Mardawi, Hany F. Atlam, Linda Abbas",
+      "published": "2026-12-24",
+      "summary": "The rapid proliferation of digital platforms and the increased complexity of data-sharing ecosystems have created significant chal- lenges for maintaining data privacy and security. Websites and mobile applications often…"
     }
   ],
   "classics": [
     {
-      "id": "2307.15043",
-      "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
-      "authors": "Andy Zou, Zifan Wang, Nicholas Carlini et al.",
-      "published": "2023-07-27",
-      "summary": "Because \"out-of-the-box\" large language models are capable of generating a great deal of objectionable content, recent work has focused on aligning these models in an attempt to prevent undesirable generation. While there has…",
+      "id": "1609.02943",
+      "title": "Stealing Machine Learning Models via Prediction APIs",
+      "authors": "Florian Tramèr, Fan Zhang, Ari Juels et al.",
+      "published": "2016-09-09",
+      "summary": "Machine learning (ML) models may be deemed confidential due to their sensitive training data, commercial value, or use in security applications. Increasingly often, confidential ML models are being deployed with publicly…",
       "domain": "cyber",
-      "year": "2023",
+      "year": "2016",
       "why": {
-        "en": "Automatically generated suffixes that jailbreak aligned language models.",
-        "es": "Sufijos generados automáticamente que hacen jailbreak a modelos de lenguaje alineados."
+        "en": "Stealing a model by querying its prediction API.",
+        "es": "Robar un modelo consultando su API de predicción."
       }
     },
     {
-      "id": "2203.02155",
-      "title": "Training language models to follow instructions with human feedback",
-      "authors": "Long Ouyang, Jeff Wu, Xu Jiang et al.",
-      "published": "2022-03-04",
-      "summary": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other…",
+      "id": "2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors": "Shunyu Yao, Jeffrey Zhao, Dian Yu et al.",
+      "published": "2022-10-06",
+      "summary": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting…",
       "domain": "ai",
       "year": "2022",
       "why": {
-        "en": "InstructGPT: training models to follow instructions with human feedback.",
-        "es": "InstructGPT: entrenar modelos para seguir instrucciones con feedback humano."
+        "en": "ReAct: interleaving reasoning and tool use, the basis of many agents.",
+        "es": "ReAct: combinar razonamiento y uso de herramientas, base de muchos agentes."
       }
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

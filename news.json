@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "curated": [
     {
       "id": "cisa-kev-22-2026-12-16",
@@ -237,85 +237,85 @@
   ],
   "auto": [
     {
-      "name": "EschatiaLabs/localdive",
-      "url": "https://github.com/EschatiaLabs/localdive",
-      "desc": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows an",
-      "stars": 551,
+      "name": "OnlyTerp/TerpPilot",
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "desc": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+      "stars": 676,
       "lang": "Python",
       "topic": "Local LLM",
-      "created": "2026-12-15"
+      "created": "2026-12-22"
     },
     {
-      "name": "pedro-wright/marmoset-hexels-4",
-      "url": "https://github.com/pedro-wright/marmoset-hexels-4",
-      "desc": "Marmoset Hexels 4 brings the studio's grid-based vector art tool to Windows illustrators, with polygonal tiling and pixel-perfect isometric canvas controls.",
-      "stars": 394,
+      "name": "oy-ai/konyok",
+      "url": "https://github.com/oy-ai/konyok",
+      "desc": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "stars": 607,
       "lang": "Rust",
-      "topic": "Reverse engineering",
-      "created": "2026-12-15"
+      "topic": "Local LLM",
+      "created": "2026-12-22"
     },
     {
-      "name": "commithillproxy/arturia-augmented-voices",
-      "url": "https://github.com/commithillproxy/arturia-augmented-voices",
-      "desc": "Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.",
-      "stars": 392,
+      "name": "eko-reddy/vectara",
+      "url": "https://github.com/eko-reddy/vectara",
+      "desc": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+      "stars": 470,
       "lang": "Rust",
       "topic": "RAG",
-      "created": "2026-12-15"
+      "created": "2026-12-22"
     },
     {
-      "name": "JoasASantos/artex-arsenal-kit",
-      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-      "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "stars": 389,
-      "lang": "Python",
-      "topic": "Reverse engineering",
-      "created": "2026-12-18"
-    },
-    {
-      "name": "Semyon487/red-giant-universe-2026",
-      "url": "https://github.com/Semyon487/red-giant-universe-2026",
-      "desc": "Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for Windows editors, adding motion graphics presets and updated film emulation looks.",
-      "stars": 389,
+      "name": "kofingo6701/trulens",
+      "url": "https://github.com/kofingo6701/trulens",
+      "desc": "Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback function scoring and dashboard monitoring across local and Windows environments.",
+      "stars": 468,
       "lang": "Rust",
-      "topic": "Cybersecurity",
-      "created": "2026-12-15"
-    },
-    {
-      "name": "henryk149/langchain-ai-sdk-kit",
-      "url": "https://github.com/henryk149/langchain-ai-sdk-kit",
-      "desc": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
-      "stars": 315,
-      "lang": "JavaScript",
       "topic": "RAG",
-      "created": "2026-12-21"
+      "created": "2026-12-22"
     },
     {
-      "name": "chang416/Qwen4-Max-Astra",
-      "url": "https://github.com/chang416/Qwen4-Max-Astra",
-      "desc": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs | 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× Prefill (435→4,005 tok/s), 0% Refusal, 0 Simplified",
-      "stars": 149,
-      "lang": "Python",
-      "topic": "Local LLM",
-      "created": "2026-12-14"
+      "name": "jacquelineflores1998/cherry-audio-synth-stack-4",
+      "url": "https://github.com/jacquelineflores1998/cherry-audio-synth-stack-4",
+      "desc": "Stacks and layers modular synthesizer emulations with preset browsing and MIDI mapping in Cherry Audio Synth Stack 4.",
+      "stars": 467,
+      "lang": "Rust",
+      "topic": "RAG",
+      "created": "2026-12-22"
     },
     {
-      "name": "XHToken/spark-ace-harness",
-      "url": "https://github.com/XHToken/spark-ace-harness",
-      "desc": "Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
-      "stars": 119,
-      "lang": "JavaScript",
-      "topic": "Local LLM",
-      "created": "2026-12-17"
+      "name": "hui-labs/gpt-pilot",
+      "url": "https://github.com/hui-labs/gpt-pilot",
+      "desc": "For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a written task and returns the results.",
+      "stars": 461,
+      "lang": "Rust",
+      "topic": "Reverse engineering",
+      "created": "2026-12-22"
     },
     {
-      "name": "midudev/brechas.es",
-      "url": "https://github.com/midudev/brechas.es",
-      "desc": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
-      "stars": 76,
-      "lang": "TypeScript",
-      "topic": "Cybersecurity",
-      "created": "2026-12-15"
+      "name": "Akchopra65/gpt-engineer",
+      "url": "https://github.com/Akchopra65/gpt-engineer",
+      "desc": "For developers who specify software in plain English, Gpt Engineer turns natural language prompts into working code and runs the build loop for you.",
+      "stars": 457,
+      "lang": "Rust",
+      "topic": "Reverse engineering",
+      "created": "2026-12-22"
+    },
+    {
+      "name": "GreenCoreFast/gpt-researcher",
+      "url": "https://github.com/GreenCoreFast/gpt-researcher",
+      "desc": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+      "stars": 456,
+      "lang": "Rust",
+      "topic": "Reverse engineering",
+      "created": "2026-12-22"
+    },
+    {
+      "name": "UNKNOWNkile/hunt-showdown-menu",
+      "url": "https://github.com/UNKNOWNkile/hunt-showdown-menu",
+      "desc": "Mark enemies, monsters, loot, and extracts through walls—tune aim assist and RageBot snap.",
+      "stars": 282,
+      "lang": "HTML",
+      "topic": "OSINT",
+      "created": "2026-12-24"
     }
   ]
 }
